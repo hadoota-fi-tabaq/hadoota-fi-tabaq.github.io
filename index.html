@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>حدوتة فى طبق</title>
+<meta name="description" content="قصص من التاريخ في طبق أكل. تابعنا على صفحاتنا: يوتيوب، فيسبوك، تيك توك.">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; min-height: 100%; }
+  body {
+    background: #f5f3f0;
+    color: #1f1b16;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    line-height: 1.6;
+    display: flex;
+    justify-content: center;
+    padding: 32px 16px 48px;
+  }
+  .card {
+    width: 100%;
+    max-width: 560px;
+  }
+  .hero {
+    display: flex;
+    justify-content: center;
+    padding: 8px 0 4px;
+  }
+  .avatar {
+    width: 148px;
+    height: 148px;
+    border-radius: 50%;
+    border: 3px solid #c9a84c;
+    box-shadow: 0 4px 18px rgba(91, 58, 142, 0.25);
+    object-fit: cover;
+  }
+  h1 {
+    text-align: center;
+    font-size: 28px;
+    margin: 16px 0 6px;
+    color: #1f1b16;
+  }
+  .intro {
+    text-align: center;
+    color: #5c564d;
+    font-size: 15px;
+    margin: 0 0 24px;
+  }
+  .group-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #5b3a8e;
+    margin: 0 2px 10px;
+  }
+  .links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 14px 18px;
+    border: 1px solid #e4ded4;
+    border-radius: 16px;
+    background: linear-gradient(135deg, rgba(91, 58, 142, 0.06), rgba(91, 58, 142, 0.02));
+  }
+  .link-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+  }
+  .link-name { font-weight: 600; }
+  .link-detail { color: #5c564d; font-size: 12px; line-height: 20px; }
+  .btn {
+    flex-shrink: 0;
+    display: inline-block;
+    background: #5b3a8e;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 20px;
+    border-radius: 999px;
+  }
+  .btn:hover { background: #4a2e75; }
+  .soon {
+    color: #5c564d;
+    font-size: 14px;
+    margin: 16px 2px 0;
+  }
+  .closing {
+    margin-top: 28px;
+    text-align: center;
+    color: #8a8378;
+    font-size: 12px;
+  }
+  @media (max-width: 480px) {
+    .avatar { width: 120px; height: 120px; }
+    .link { padding: 12px 14px; gap: 12px; }
+    h1 { font-size: 24px; }
+  }
+</style>
+</head>
+<body>
+  <main class="card">
+    <div class="hero">
+      <img class="avatar" src="avatar.png" alt="شعار حدوتة فى طبق: طباخ مؤرخ على خلفية بنفسجية">
+    </div>
+    <h1>حدوتة فى طبق</h1>
+    <p class="intro">قصص من التاريخ في طبق أكل. تابعنا على صفحاتنا.</p>
+    <p class="group-label">صفحاتنا</p>
+    <div class="links">
+      <div class="link">
+        <div class="link-text">
+          <span class="link-name">يوتيوب</span>
+          <span class="link-detail">حلقات حدوتة فى طبق كاملة</span>
+        </div>
+        <a class="btn" href="https://www.youtube.com/channel/UCHKtWRlKLdx9hvHPMfDHnCg">تابعنا</a>
+      </div>
+      <div class="link">
+        <div class="link-text">
+          <span class="link-name">فيسبوك</span>
+          <span class="link-detail">صفحة حدوتة فى طبق</span>
+        </div>
+        <a class="btn" href="https://www.facebook.com/profile.php?id=61597051379304">تابعنا</a>
+      </div>
+      <div class="link">
+        <div class="link-text">
+          <span class="link-name">تيك توك</span>
+          <span class="link-detail">فيديوهات قصيرة من حدوتة فى طبق</span>
+        </div>
+        <a class="btn" href="https://www.tiktok.com/@hadouta.fi.tapeq">تابعنا</a>
+      </div>
+    </div>
+    <p class="soon">إنستجرام قريباً.</p>
+    <p class="closing">الروابط اتأكدت ٢٨ نوفمبر ٢٠٢٦.</p>
+  </main>
+</body>
+</html>
